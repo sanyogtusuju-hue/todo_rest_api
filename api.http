@@ -1,0 +1,44 @@
+@base = http://localhost:5000/api/tasks
+# After running "Create", copy the returned _id into the variable below
+@id = PASTE_TASK_ID_HERE
+
+### 1. Create a task (201)
+POST {{base}}
+Content-Type: application/json
+
+{
+  "title": "Finish networking lab",
+  "description": "Complete chapter 4 exercises",
+  "dueDate": "2026-12-20"
+}
+
+### 2. Create with missing title (400)
+POST {{base}}
+Content-Type: application/json
+
+{
+  "description": "No title here"
+}
+
+### 3. Get all tasks (200)
+GET {{base}}
+
+### 4. Get completed tasks only (200)
+GET {{base}}?completed=true
+
+### 5. Get one task (200)
+GET {{base}}/{{id}}
+
+### 6. Get a task that does not exist (404)
+GET {{base}}/64b7f0c2a1b2c3d4e5f60718
+
+### 7. Update a task (200)
+PATCH {{base}}/{{id}}
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+### 8. Delete a task (200)
+DELETE {{base}}/{{id}}

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Finish networking lab",
+      "description": "Complete chapter 4 exercises",
+      "dueDate": "2026-12-20"
+    }
+order: 1000

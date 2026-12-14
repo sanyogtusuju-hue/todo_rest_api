@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/tasks?completed=true"
+method: GET
+queryParams:
+  completed: "true"
+order: 4000
