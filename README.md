@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # To Do List REST API
 
 A collaborative To Do List REST API built with Node.js, Express and MongoDB (Mongoose).
@@ -72,3 +73,7 @@ Errors: 400 for validation or invalid JSON, 404 for unknown task or route, 500 f
 ## Testing
 
 Open `api.http` in VS Code with the REST Client extension, or import `todo_api.postman_collection.json` into Postman. Create a task first, then copy its `_id` into the `id` variable (or the Postman `taskId` variable).
+=======
+# todo_rest_api
+To-Do List REST API using Node.js, Express and MongoDB
+>>>>>>> 28e8017c2c4788fe83b507ade937a00a67be9397
